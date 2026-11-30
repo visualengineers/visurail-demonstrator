@@ -1,0 +1,153 @@
+.loom-view-panel {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.loom-view {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  overscroll-behavior: contain;
+  touch-action: none;
+}
+
+.loom-view__stage {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  /*
+    Important:
+    Do not use flex centering here.
+    Panzoom must be the only thing positioning the canvas.
+  */
+}
+
+.loom-view__canvas {
+  position: absolute;
+  top: 1.5vh;
+  left: 0;
+
+  height: 76vh;
+  width: auto;
+
+  transform-origin: 0 0;
+  cursor: grab;
+}
+
+.loom-view__canvas:active {
+  cursor: grabbing;
+}
+
+.loom-view__canvas svg {
+  display: block;
+
+  height: 100%;
+  width: auto;
+
+  max-width: none;
+}
+
+.loom-view [data-kind="route"],
+.loom-view [data-kind="station"] {
+  cursor: pointer;
+}
+
+.loom-view [data-kind="route"].is-selected,
+.loom-view [data-kind="station"].is-selected {
+  opacity: 1;
+}
+
+.loom-view {
+  svg [data-kind="route"],
+  svg [data-kind="station"] {
+    cursor: pointer;
+  }
+
+  /* comment out these 3 lines to show the SVG line outlines! */
+  svg [data-kind="route"].route-outline {
+    display: none;
+  }
+
+  svg [data-kind="route"]:not(.interactive-route-hitarea),
+  svg [data-kind="station"]:not(.interactive-station-hitarea) {
+    transition:
+      opacity 120ms ease,
+      stroke 120ms ease;
+  }
+
+  svg [data-kind="route"].is-muted:not(.interactive-route-hitarea) {
+    stroke: #dddddd !important;
+    opacity: 1 !important;
+  }
+
+  svg [data-kind="route"].route-outline.is-muted {
+    stroke: #f2f2f2 !important;
+    opacity: 1 !important;
+  }
+
+  svg [data-kind="station"].is-muted:not(.interactive-station-hitarea) {
+    opacity: 1 !important;
+  }
+
+  /* Muted station marker: solid gray fill, no transparency */
+  svg [data-kind="station"][data-point-type="station-marker"].is-muted,
+  svg [data-kind="station"].station-marker.is-muted {
+    fill: #eef0f2 !important;
+    fill-opacity: 1 !important;
+
+    stroke: #9da3a8 !important;
+    stroke-opacity: 1 !important;
+
+    opacity: 1 !important;
+  }
+
+  /* Muted station labels */
+  svg text[data-kind="station"].is-muted,
+  svg [data-kind="station"][data-point-type="station-label"].is-muted {
+    fill: #9da3a8 !important;
+    opacity: 1 !important;
+  }
+
+  svg [data-kind="route"].is-active:not(.interactive-route-hitarea),
+  svg [data-kind="route"].is-selected:not(.interactive-route-hitarea),
+  svg [data-kind="route"].is-hovered:not(.interactive-route-hitarea),
+  svg [data-kind="station"].is-active:not(.interactive-station-hitarea),
+  svg [data-kind="station"].is-selected:not(.interactive-station-hitarea),
+  svg [data-kind="station"].is-hovered:not(.interactive-station-hitarea) {
+    opacity: 1 !important;
+  }
+
+  svg .interactive-route-hitarea {
+    fill: none !important;
+    stroke: rgba(0, 0, 0, 0.001) !important;
+    stroke-width: 90px !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+    opacity: 1 !important;
+    pointer-events: stroke;
+    cursor: pointer;
+  }
+
+  svg .interactive-station-hitarea {
+    fill: rgba(0, 0, 0, 0.001) !important;
+    stroke: none !important;
+    opacity: 1 !important;
+    pointer-events: all;
+    cursor: pointer;
+  }
+}
+
+.locomotive-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}

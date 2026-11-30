@@ -1,0 +1,232 @@
+{
+  "Aachen": [
+    "line_11"
+  ],
+  "Augsburg": [
+    "line_11"
+  ],
+  "Bebra": [
+    "line_1",
+    "line_9",
+    "line_10"
+  ],
+  "Berlin": [
+    "line_0",
+    "line_2"
+  ],
+  "Bremen": [
+    "line_6",
+    "line_8",
+    "line_13"
+  ],
+  "Bremerhaven": [
+    "line_6"
+  ],
+  "Chemnitz": [
+    "line_7",
+    "line_14"
+  ],
+  "Dortmund": [
+    "line_7",
+    "line_8"
+  ],
+  "Dresden": [
+    "line_0",
+    "line_7",
+    "line_12"
+  ],
+  "Duisburg": [
+    "line_7",
+    "line_8"
+  ],
+  "Düsseldorf": [
+    "line_7",
+    "line_8"
+  ],
+  "Emmerich am Rhein": [
+    "line_7"
+  ],
+  "Erfurt": [
+    "line_6",
+    "line_10"
+  ],
+  "Flensburg": [
+    "line_1"
+  ],
+  "Frankfurt (Oder)": [
+    "line_2"
+  ],
+  "Frankfurt am Main": [
+    "line_4",
+    "line_10"
+  ],
+  "Freiburg im Breisgau": [
+    "line_4"
+  ],
+  "Görlitz": [
+    "line_0",
+    "line_12"
+  ],
+  "Hagen": [
+    "line_7",
+    "line_13"
+  ],
+  "Halle (Saale)": [
+    "line_7",
+    "line_10"
+  ],
+  "Hamburg": [
+    "line_1",
+    "line_13",
+    "line_14"
+  ],
+  "Hamm": [
+    "line_4",
+    "line_13"
+  ],
+  "Hannover": [
+    "line_1",
+    "line_6",
+    "line_12"
+  ],
+  "Herne": [
+    "line_8"
+  ],
+  "Ingolstadt": [
+    "line_2",
+    "line_3"
+  ],
+  "Karlsruhe": [
+    "line_3",
+    "line_4",
+    "line_10"
+  ],
+  "Kassel": [
+    "line_1",
+    "line_5",
+    "line_7",
+    "line_9"
+  ],
+  "Koblenz": [
+    "line_5"
+  ],
+  "Kornwestheim": [
+    "line_3",
+    "line_11"
+  ],
+  "Krefeld": [
+    "line_7"
+  ],
+  "Köln": [
+    "line_8",
+    "line_11"
+  ],
+  "Leipzig": [
+    "line_2",
+    "line_7",
+    "line_10",
+    "line_14"
+  ],
+  "Lindau (Bodensee)": [
+    "line_1"
+  ],
+  "Ludwigshafen am Rhein": [
+    "line_4",
+    "line_10"
+  ],
+  "Lübeck": [
+    "line_13"
+  ],
+  "Magdeburg": [
+    "line_5",
+    "line_12",
+    "line_14"
+  ],
+  "Mainz": [
+    "line_11"
+  ],
+  "Mannheim": [
+    "line_4",
+    "line_10",
+    "line_11"
+  ],
+  "Mönchengladbach": [
+    "line_8"
+  ],
+  "München": [
+    "line_11"
+  ],
+  "Neuseddin": [
+    "line_2"
+  ],
+  "Neuss": [
+    "line_8"
+  ],
+  "Nürnberg": [
+    "line_2",
+    "line_6",
+    "line_9"
+  ],
+  "Oberhausen": [
+    "line_7"
+  ],
+  "Offenburg": [
+    "line_4"
+  ],
+  "Osnabrück": [
+    "line_4",
+    "line_8",
+    "line_9",
+    "line_13"
+  ],
+  "Passau": [
+    "line_3"
+  ],
+  "Regensburg": [
+    "line_3",
+    "line_6"
+  ],
+  "Rheine": [
+    "line_4",
+    "line_8"
+  ],
+  "Rostock": [
+    "line_0",
+    "line_13"
+  ],
+  "Saarbrücken": [
+    "line_3",
+    "line_8"
+  ],
+  "Schwerte": [
+    "line_4",
+    "line_13"
+  ],
+  "Senftenberg": [
+    "line_0",
+    "line_12"
+  ],
+  "Trier": [
+    "line_5",
+    "line_8"
+  ],
+  "Ulm": [
+    "line_1",
+    "line_2",
+    "line_11"
+  ],
+  "Weil am Rhein": [
+    "line_4"
+  ],
+  "Wilhelmshaven": [
+    "line_4"
+  ],
+  "Wustermark": [
+    "line_0",
+    "line_5"
+  ],
+  "Zwickau": [
+    "line_2",
+    "line_14"
+  ]
+}

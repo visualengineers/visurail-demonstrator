@@ -1,0 +1,29 @@
+.locomotive-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.locomotive-marker__outer,
+.locomotive-marker__inner {
+  vector-effect: non-scaling-stroke;
+}
+
+.locomotive-marker__outer {
+  stroke: var(--loco-color);
+}
+
+.locomotive-marker__inner {
+  fill: var(--loco-color);
+}
+
+.locomotive-layer {
+  pointer-events: none;
+}
+
+.locomotive-marker {
+  pointer-events: auto;
+}

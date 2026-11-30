@@ -1,0 +1,604 @@
+/* VisuRail Showcase
+ * Weiterführung der bisherigen App.scss mit neuem Grid-Layout.
+ * Die Styles von LoomView, SpaceTimeView, ResourcesView und TimeAxis
+ * bleiben in den jeweiligen Komponenten-Stylesheets.
+ */
+
+:root {
+  --fs-xs: clamp(11px, 0.7vw, 12px);
+  --fs-sm: clamp(12px, 0.8vw, 14px);
+  --fs-md: clamp(13px, 0.85vw, 15px);
+  --fs-lg: clamp(14px, 1vw, 16px);
+  --fs-xl: clamp(16px, 1.4vw, 22px);
+}
+
+/* Gesamtlayout: links Lokomotiven, Mitte Visualisierung,
+ * rechts kontextabhängiges Panel; Topbar und Zeitachse im Grid. */
+.showcase {
+  --showcase-left-width: clamp(195px, 12vw, 320px);
+  --showcase-right-width: clamp(315px, 21vw, 520px);
+  --showcase-gap: 12px;
+  --showcase-radius: 16px;
+  --showcase-accent: #355f8b;
+  --showcase-bg: #eef2f6;
+
+  display: grid;
+  box-sizing: border-box;
+  grid-template-columns:
+    var(--showcase-left-width) minmax(0, 1fr) var(--showcase-right-width);
+  gap: var(--showcase-gap);
+
+  width: 100%;
+  min-width: 0;
+  height: 100vh;
+  height: 100dvh;
+  padding: 12px;
+  overflow: hidden;
+
+  background: var(--showcase-bg);
+  color: #273545;
+  font-size: var(--fs-md);
+}
+
+.showcase *,
+.showcase *::before,
+.showcase *::after {
+  box-sizing: border-box;
+}
+
+/* Current App layout: the map timeline lives inside the map view. */
+.showcase--without-timeline {
+  grid-template-rows: 66px minmax(0, 1fr);
+  grid-template-areas:
+    "sidebar topbar topbar"
+    "sidebar workspace context";
+}
+
+/* Linke Sidebar: übernimmt die Transparenz, Rundung und Typografie
+ * aus den früheren .sidebar / .sidebar__header / .sidebar__resources. */
+.showcase__sidebar {
+  grid-area: sidebar;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: var(--showcase-radius);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  font-size: clamp(12.5px, 0.75vw, 15px);
+}
+
+/* Fluid font sizes: compact on laptops, roomier on large monitors. */
+.showcase__sidebar .resources-view__title {
+  font-size: clamp(11px, 0.65vw, 12px);
+}
+
+.showcase__sidebar .resources-view__name {
+  font-size: clamp(12.5px, 0.75vw, 15px);
+  line-height: 1.3;
+}
+
+/* Keep locomotive rows compact without affecting the visualizations. */
+.showcase__sidebar .resources-view__list {
+  gap: clamp(2px, 0.16vw, 6px);
+}
+
+.showcase__sidebar .resources-view__card {
+  padding-block: clamp(5px, 0.35vw, 9px);
+}
+
+.showcase__sidebar .resources-view__row {
+  gap: clamp(8px, 0.5vw, 12px);
+}
+
+.showcase__sidebar .resources-view__loco-color {
+  width: clamp(17px, 1vw, 20px);
+  height: clamp(17px, 1vw, 20px);
+  flex: 0 0 auto;
+}
+
+.showcase__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  padding: clamp(12px, 0.85vw, 16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.42);
+}
+
+.showcase__logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.showcase__brand-name {
+  margin-left: auto;
+  text-align: right;
+  font-size: clamp(16px, 1.2vw, 22px);
+  font-weight: 600;
+  font-style: italic;
+}
+
+.showcase__resources {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: clamp(10px, 0.7vw, 12px);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.showcase__resources > .resources-view {
+  width: 100%;
+  min-width: 0;
+  flex: 1 0 auto;
+}
+
+/* Topbar: Switcher über der Mitte, Navigation über dem rechten Panel. */
+.showcase__topbar {
+  grid-area: topbar;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--showcase-right-width);
+  gap: var(--showcase-gap);
+  align-items: start;
+  min-width: 0;
+  min-height: 0;
+}
+
+.showcase__topbar-views,
+.showcase__topbar-nav {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.showcase-view-switcher {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.showcase-view-switcher__button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 70px;
+  min-height: 48px;
+  padding: 5px 9px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #35475a;
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--fs-xs);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.showcase-view-switcher__button svg {
+  flex: 0 0 auto;
+}
+
+.showcase-view-switcher__button:hover:not(:disabled),
+.showcase-view-switcher__reset:hover {
+  background: #edf2f6;
+}
+
+.showcase-view-switcher__button.is-active {
+  background: #e5edf4;
+  color: var(--showcase-accent);
+  font-weight: 600;
+}
+
+.showcase-view-switcher__button:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+.showcase-view-switcher__separator {
+  flex: 0 0 1px;
+  align-self: center;
+  width: 1px;
+  height: 27px;
+  margin: 0 2px;
+  background: #e2e9ee;
+}
+
+.showcase-view-switcher__reset {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  flex: 0 0 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #35475a;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.showcase-navigation {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+  min-height: 38px;
+  padding: 3px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.showcase-navigation__button {
+  min-width: 0;
+  padding: 8px 6px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #46515d;
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+
+.showcase-navigation__button:hover:not(.is-active) {
+  background: #f0f4f7;
+}
+
+.showcase-navigation__button.is-active {
+  background: var(--showcase-accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.showcase :is(button, a):focus-visible {
+  outline: 2px solid #4f92cc;
+  outline-offset: 2px;
+}
+
+/* Hauptvisualisierung mit optionaler Side-by-Side-Ansicht. */
+.showcase__workspace {
+  grid-area: workspace;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.showcase__views {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.showcase__views--split {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 24px;
+    bottom: 24px;
+    width: 1px;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: 2;
+
+    background: linear-gradient(
+      to bottom,
+      rgba(53, 95, 139, 0),
+      rgba(53, 95, 139, 0.18) 10%,
+      rgba(53, 95, 139, 0.28) 50%,
+      rgba(53, 95, 139, 0.18) 90%,
+      rgba(53, 95, 139, 0)
+    );
+  }
+}
+
+.showcase__view {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #edf3f5;
+}
+
+.showcase__view .loom-view,
+.showcase__view .space-time-diagram {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Rechtes ContextPanel: gleiche Panel-Optik wie bisherige Sidebar. */
+.showcase__context {
+  grid-area: context;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  padding: clamp(9px, 0.62vw, 18px);
+  border-radius: var(--showcase-radius);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  font-size: clamp(12px, 0.7vw, 15px);
+  margin-top: -24px;
+}
+
+/* Compact mission typography without altering other UI components. */
+.showcase__context :is(p, label, li, button) {
+  font-size: clamp(12px, 0.7vw, 14px);
+  line-height: 1.35;
+}
+
+/* Avoid the browser's generous default paragraph margins. */
+.showcase__context p {
+  margin-block: 0 0.65em;
+}
+
+.showcase__context p:last-child {
+  margin-bottom: 0;
+}
+
+.showcase-context-panel {
+  min-width: 0;
+}
+
+.showcase-context-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 0;
+  margin-bottom: clamp(6px, 0.42vw, 12px);
+  padding-bottom: clamp(6px, 0.42vw, 10px);
+  border-bottom: 1px solid #ecf0f3;
+}
+
+.showcase-context-panel__eyebrow {
+  display: block;
+  margin-bottom: clamp(2px, 0.2vw, 4px);
+  color: #7f8b96;
+  font-size: var(--fs-xs);
+}
+
+.showcase-context-panel__title {
+  margin: 0;
+  color: #26394b;
+  font-size: clamp(14px, 0.82vw, 18px);
+  font-weight: 600;
+}
+
+.showcase-context-panel__description {
+  margin: 0;
+  padding: clamp(8px, 0.55vw, 14px);
+  border-radius: 9px;
+  background: #f1f5f7;
+  color: #374452;
+  font-size: clamp(12px, 0.7vw, 14px);
+  line-height: 1.35;
+}
+
+/* Zeitachse in der mittleren Grid-Spalte, statt absoluter
+ * Positionierung mit einem festen linken Offset. */
+.showcase__timeline {
+  grid-area: timeline;
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.showcase__timeline > .time-axis-wrapper {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Karten- und Diagrammansichten */
+.showcase__view--schematic,
+.showcase__view--diagram {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Available visualization area */
+.showcase__schematic-canvas,
+.showcase__view-canvas {
+  position: relative;
+  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Visualization fills its canvas */
+.showcase__schematic-canvas > .loom-view-panel,
+.showcase__view-canvas > .space-time-diagram-panel {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+}
+
+/* Timeline directly below each map */
+.showcase__timeline--inline {
+  position: relative;
+  flex: 0 0 104px;
+  width: 100%;
+  height: 104px;
+  min-height: 0;
+  padding-bottom: 8px;
+}
+
+.showcase-view-switcher__separator {
+  flex: 0 0 1px;
+  align-self: center;
+  width: 1px;
+  height: 34px;
+  margin: 0 6px;
+  background: #d5dfe6;
+}
+
+/* ------------------------------------------------------------------
+   Responsive layout
+   > 1150px: fluid desktop / laptop widths, horizontal split
+   861-1150px: compact desktop widths, horizontal split
+   <= 860px: tablet, context panel below; stacked split
+   <= 600px: mobile, all panels stacked
+   Typography stays fluid at all widths (see above).
+   ------------------------------------------------------------------ */
+
+/* Compact desktop windows; never overrides the larger laptop widths. */
+@media (min-width: 861px) and (max-width: 1150px) {
+  .showcase {
+    --showcase-left-width: 190px;
+    --showcase-right-width: 290px;
+    --showcase-gap: 10px;
+    padding: 10px;
+  }
+
+  .showcase-view-switcher__button {
+    min-width: 58px;
+    padding-inline: 6px;
+  }
+
+  .showcase__sidebar .resources-view__card {
+    padding-block: 5px;
+  }
+
+  .showcase__context {
+    padding: 8px;
+  }
+}
+
+/* Small layouts: horizontal separator and vertically stacked views. */
+@media (max-width: 860px) {
+  .showcase__topbar {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .showcase__views--split {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+
+    &::after {
+      left: 24px;
+      right: 24px;
+      top: 50%;
+      bottom: auto;
+      width: auto;
+      height: 1px;
+      transform: translateY(-50%);
+      background: linear-gradient(
+        to right,
+        rgba(53, 95, 139, 0),
+        rgba(53, 95, 139, 0.18) 10%,
+        rgba(53, 95, 139, 0.28) 50%,
+        rgba(53, 95, 139, 0.18) 90%,
+        rgba(53, 95, 139, 0)
+      );
+    }
+  }
+}
+
+/* Tablet: sidebar left, workspace beside it, context underneath. */
+@media (min-width: 601px) and (max-width: 860px) {
+  .showcase--without-timeline {
+    grid-template-columns: 180px minmax(0, 1fr);
+    grid-template-rows: auto minmax(440px, 1fr) auto;
+    grid-template-areas:
+      "sidebar topbar"
+      "sidebar workspace"
+      "context context";
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .showcase__context {
+    min-height: 210px;
+  }
+
+  /* Two usable view heights rather than two narrow columns. */
+  .showcase--without-timeline:has(.showcase__views--split) {
+    grid-template-rows: auto minmax(760px, auto) auto;
+  }
+
+}
+
+/* Mobile: panels below one another and split views stacked vertically. */
+@media (max-width: 600px) {
+  .showcase--without-timeline {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(340px, 55vh) auto;
+    grid-template-areas:
+      "sidebar"
+      "topbar"
+      "workspace"
+      "context";
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .showcase__sidebar {
+    max-height: 230px;
+  }
+
+  .showcase__brand {
+    padding: 12px 14px;
+  }
+
+  /* Keep each view readable, and allow page scrolling. */
+  .showcase--without-timeline:has(.showcase__views--split) {
+    grid-template-rows: auto auto minmax(760px, auto) auto;
+  }
+
+}

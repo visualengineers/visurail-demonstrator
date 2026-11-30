@@ -1,0 +1,4334 @@
+{
+	"type": "FeatureCollection",
+	"lines": [
+		{
+			"id": "line_0",
+			"label": "Rostock → Görlitz",
+			"departure": "Mo 05:00",
+			"arrival": "So 18:25",
+			"departure_min": 300,
+			"total_duration_min": 7945,
+			"station_schedule": [
+				{
+					"station": "Görlitz",
+					"arrive_min": 0,
+					"depart_min": 300,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0001"
+				},
+				{
+					"station": "Dresden",
+					"arrive_min": 1820,
+					"depart_min": 2030,
+					"time_min": 1820,
+					"time": "Di 06:20",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0002"
+				},
+				{
+					"station": "Senftenberg",
+					"arrive_min": 3045,
+					"depart_min": 3495,
+					"time_min": 3045,
+					"time": "Mi 02:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0003"
+				},
+				{
+					"station": "Berlin",
+					"arrive_min": 5185,
+					"depart_min": 5605,
+					"time_min": 5185,
+					"time": "Do 14:25",
+					"action": "Halt",
+					"trasse_to_next": "TN-0004"
+				},
+				{
+					"station": "Wustermark",
+					"arrive_min": 6110,
+					"depart_min": 6530,
+					"time_min": 6110,
+					"time": "Fr 05:50",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0005"
+				},
+				{
+					"station": "Rostock",
+					"arrive_min": 9745,
+					"depart_min": 10075,
+					"time_min": 9745,
+					"time": "So 18:25",
+					"action": "Entladung"
+				}
+			],
+			"loco_type": "TRAXX",
+			"loco_id": "TRAXX 01"
+		},
+		{
+			"id": "line_1",
+			"label": "Flensburg → Lindau (Bodensee)",
+			"departure": "Mo 04:30",
+			"arrival": "So 17:25",
+			"departure_min": 270,
+			"total_duration_min": 7855,
+			"station_schedule": [
+				{
+					"station": "Flensburg",
+					"arrive_min": 0,
+					"depart_min": 270,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0006"
+				},
+				{
+					"station": "Hamburg",
+					"arrive_min": 1785,
+					"depart_min": 2055,
+					"time_min": 1785,
+					"time": "Di 05:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0007"
+				},
+				{
+					"station": "Hannover",
+					"arrive_min": 3190,
+					"depart_min": 3790,
+					"time_min": 3190,
+					"time": "Mi 05:10",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0008"
+				},
+				{
+					"station": "Kassel",
+					"arrive_min": 4925,
+					"depart_min": 5135,
+					"time_min": 4925,
+					"time": "Do 10:05",
+					"action": "Halt",
+					"trasse_to_next": "TN-0009"
+				},
+				{
+					"station": "Bebra",
+					"arrive_min": 5515,
+					"depart_min": 5725,
+					"time_min": 5515,
+					"time": "Do 19:55",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0010"
+				},
+				{
+					"station": "Ulm",
+					"arrive_min": 8470,
+					"depart_min": 8740,
+					"time_min": 8470,
+					"time": "Sa 21:10",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0011"
+				},
+				{
+					"station": "Lindau (Bodensee)",
+					"arrive_min": 9685,
+					"depart_min": 10075,
+					"time_min": 9685,
+					"time": "So 17:25",
+					"action": "Entladung"
+				}
+			],
+			"loco_type": "TRAXX",
+			"loco_id": "TRAXX 02"
+		},
+		{
+			"id": "line_2",
+			"label": "Frankfurt (Oder) → Ulm",
+			"departure": "Mo 07:00",
+			"arrival": "So 16:25",
+			"departure_min": 420,
+			"total_duration_min": 6265,
+			"station_schedule": [
+				{
+					"station": "Frankfurt (Oder)",
+					"arrive_min": 0,
+					"depart_min": 420,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0012"
+				},
+				{
+					"station": "Berlin",
+					"arrive_min": 1190,
+					"depart_min": 1880,
+					"time_min": 1190,
+					"time": "Mo 19:50",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0013"
+				},
+				{
+					"station": "Neuseddin",
+					"arrive_min": 2075,
+					"depart_min": 2285,
+					"time_min": 2075,
+					"time": "Di 10:35",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0014"
+				},
+				{
+					"station": "Leipzig",
+					"arrive_min": 3345,
+					"depart_min": 3735,
+					"time_min": 3345,
+					"time": "Mi 07:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0015"
+				},
+				{
+					"station": "Zwickau",
+					"arrive_min": 4410,
+					"depart_min": 5010,
+					"time_min": 4410,
+					"time": "Do 01:30",
+					"action": "Halt",
+					"trasse_to_next": "TN-0016"
+				},
+				{
+					"station": "Nürnberg",
+					"arrive_min": 6745,
+					"depart_min": 7165,
+					"time_min": 6745,
+					"time": "Fr 16:25",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0017"
+				},
+				{
+					"station": "Ingolstadt",
+					"arrive_min": 7935,
+					"depart_min": 8565,
+					"time_min": 7935,
+					"time": "Sa 12:15",
+					"action": "Halt",
+					"trasse_to_next": "TN-0018"
+				},
+				{
+					"station": "Ulm",
+					"arrive_min": 9625,
+					"depart_min": 10075,
+					"time_min": 9625,
+					"time": "So 16:25",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "TRAXX",
+			"loco_id": "TRAXX 03"
+		},
+		{
+			"id": "line_3",
+			"label": "Saarbrücken → Passau",
+			"departure": "Mo 03:00",
+			"arrival": "So 18:40",
+			"departure_min": 180,
+			"total_duration_min": 7660,
+			"station_schedule": [
+				{
+					"station": "Saarbrücken",
+					"arrive_min": 0,
+					"depart_min": 180,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0019"
+				},
+				{
+					"station": "Karlsruhe",
+					"arrive_min": 1865,
+					"depart_min": 2195,
+					"time_min": 1865,
+					"time": "Di 07:05",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0020"
+				},
+				{
+					"station": "Kornwestheim",
+					"arrive_min": 3115,
+					"depart_min": 3715,
+					"time_min": 3115,
+					"time": "Mi 03:55",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0021"
+				},
+				{
+					"station": "Ingolstadt",
+					"arrive_min": 6165,
+					"depart_min": 6705,
+					"time_min": 6165,
+					"time": "Fr 06:45",
+					"action": "Halt",
+					"trasse_to_next": "TN-0022"
+				},
+				{
+					"station": "Regensburg",
+					"arrive_min": 7625,
+					"depart_min": 8075,
+					"time_min": 7625,
+					"time": "Sa 07:05",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0023"
+				},
+				{
+					"station": "Passau",
+					"arrive_min": 9760,
+					"depart_min": 10075,
+					"time_min": 9760,
+					"time": "So 18:40",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "TRAXX",
+			"loco_id": "TRAXX 04"
+		},
+		{
+			"id": "line_4",
+			"label": "Wilhelmshaven → Weil am Rhein",
+			"departure": "Mo 06:30",
+			"arrival": "So 19:00",
+			"departure_min": 390,
+			"total_duration_min": 5100,
+			"station_schedule": [
+				{
+					"station": "Weil am Rhein",
+					"arrive_min": 0,
+					"depart_min": 390,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0024"
+				},
+				{
+					"station": "Freiburg im Breisgau",
+					"arrive_min": 725,
+					"depart_min": 1235,
+					"time_min": 725,
+					"time": "Mo 12:05",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0025"
+				},
+				{
+					"station": "Offenburg",
+					"arrive_min": 1570,
+					"depart_min": 1840,
+					"time_min": 1570,
+					"time": "Di 02:10",
+					"action": "Halt",
+					"trasse_to_next": "TN-0026"
+				},
+				{
+					"station": "Karlsruhe",
+					"arrive_min": 2310,
+					"depart_min": 2580,
+					"time_min": 2310,
+					"time": "Di 14:30",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0027"
+				},
+				{
+					"station": "Ludwigshafen am Rhein",
+					"arrive_min": 2985,
+					"depart_min": 3555,
+					"time_min": 2985,
+					"time": "Mi 01:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0028"
+				},
+				{
+					"station": "Mannheim",
+					"arrive_min": 3620,
+					"depart_min": 3890,
+					"time_min": 3620,
+					"time": "Mi 12:20",
+					"action": "Halt",
+					"trasse_to_next": "TN-0029"
+				},
+				{
+					"station": "Frankfurt am Main",
+					"arrive_min": 4360,
+					"depart_min": 4900,
+					"time_min": 4360,
+					"time": "Do 00:40",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0030"
+				},
+				{
+					"station": "Schwerte",
+					"arrive_min": 6040,
+					"depart_min": 6580,
+					"time_min": 6040,
+					"time": "Fr 04:40",
+					"action": "Halt",
+					"trasse_to_next": "TN-0031"
+				},
+				{
+					"station": "Hamm",
+					"arrive_min": 6780,
+					"depart_min": 7230,
+					"time_min": 6780,
+					"time": "Fr 17:00",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0032"
+				},
+				{
+					"station": "Rheine",
+					"arrive_min": 7700,
+					"depart_min": 7910,
+					"time_min": 7700,
+					"time": "Sa 08:20",
+					"action": "Halt",
+					"trasse_to_next": "TN-0033"
+				},
+				{
+					"station": "Osnabrück",
+					"arrive_min": 8180,
+					"depart_min": 8840,
+					"time_min": 8180,
+					"time": "Sa 16:20",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0034"
+				},
+				{
+					"station": "Wilhelmshaven",
+					"arrive_min": 9780,
+					"depart_min": 10075,
+					"time_min": 9780,
+					"time": "So 19:00",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "Vectron Dual",
+			"loco_id": "Vectron Dual 01"
+		},
+		{
+			"id": "line_5",
+			"label": "Trier → Wustermark",
+			"departure": "Mo 09:30",
+			"arrival": "So 17:25",
+			"departure_min": 570,
+			"total_duration_min": 7825,
+			"station_schedule": [
+				{
+					"station": "Trier",
+					"arrive_min": 0,
+					"depart_min": 570,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0035"
+				},
+				{
+					"station": "Koblenz",
+					"arrive_min": 1900,
+					"depart_min": 2170,
+					"time_min": 1900,
+					"time": "Di 07:40",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0036"
+				},
+				{
+					"station": "Kassel",
+					"arrive_min": 4680,
+					"depart_min": 5160,
+					"time_min": 4680,
+					"time": "Do 06:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0037"
+				},
+				{
+					"station": "Magdeburg",
+					"arrive_min": 7670,
+					"depart_min": 8210,
+					"time_min": 7670,
+					"time": "Sa 07:50",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0038"
+				},
+				{
+					"station": "Wustermark",
+					"arrive_min": 9685,
+					"depart_min": 10075,
+					"time_min": 9685,
+					"time": "So 17:25",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "Vectron Dual",
+			"loco_id": "Vectron Dual 02"
+		},
+		{
+			"id": "line_6",
+			"label": "Bremerhaven → Regensburg",
+			"departure": "Mo 04:00",
+			"arrival": "So 16:55",
+			"departure_min": 240,
+			"total_duration_min": 8005,
+			"station_schedule": [
+				{
+					"station": "Bremerhaven",
+					"arrive_min": 0,
+					"depart_min": 240,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0039"
+				},
+				{
+					"station": "Bremen",
+					"arrive_min": 1040,
+					"depart_min": 1280,
+					"time_min": 1040,
+					"time": "Mo 17:20",
+					"action": "Halt",
+					"trasse_to_next": "TN-0040"
+				},
+				{
+					"station": "Hannover",
+					"arrive_min": 2480,
+					"depart_min": 2900,
+					"time_min": 2480,
+					"time": "Di 17:20",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0041"
+				},
+				{
+					"station": "Erfurt",
+					"arrive_min": 5435,
+					"depart_min": 5915,
+					"time_min": 5435,
+					"time": "Do 18:35",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0042"
+				},
+				{
+					"station": "Nürnberg",
+					"arrive_min": 8185,
+					"depart_min": 8455,
+					"time_min": 8185,
+					"time": "Sa 16:25",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0043"
+				},
+				{
+					"station": "Regensburg",
+					"arrive_min": 9655,
+					"depart_min": 10075,
+					"time_min": 9655,
+					"time": "So 16:55",
+					"action": "Beladung"
+				}
+			],
+			"loco_type": "Vectron Dual",
+			"loco_id": "Vectron Dual 03"
+		},
+		{
+			"id": "line_7",
+			"label": "Emmerich am Rhein → Dresden",
+			"departure": "Mo 04:30",
+			"arrival": "So 17:50",
+			"departure_min": 270,
+			"total_duration_min": 4700,
+			"station_schedule": [
+				{
+					"station": "Dresden",
+					"arrive_min": 0,
+					"depart_min": 270,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0044"
+				},
+				{
+					"station": "Chemnitz",
+					"arrive_min": 705,
+					"depart_min": 1275,
+					"time_min": 705,
+					"time": "Mo 11:45",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0045"
+				},
+				{
+					"station": "Leipzig",
+					"arrive_min": 1780,
+					"depart_min": 2230,
+					"time_min": 1780,
+					"time": "Di 05:40",
+					"action": "Halt",
+					"trasse_to_next": "TN-0046"
+				},
+				{
+					"station": "Halle (Saale)",
+					"arrive_min": 2445,
+					"depart_min": 3075,
+					"time_min": 2445,
+					"time": "Di 16:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0047"
+				},
+				{
+					"station": "Kassel",
+					"arrive_min": 4305,
+					"depart_min": 4845,
+					"time_min": 4305,
+					"time": "Mi 23:45",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0048"
+				},
+				{
+					"station": "Dortmund",
+					"arrive_min": 5860,
+					"depart_min": 6220,
+					"time_min": 5860,
+					"time": "Fr 01:40",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0049"
+				},
+				{
+					"station": "Hagen",
+					"arrive_min": 6365,
+					"depart_min": 6935,
+					"time_min": 6365,
+					"time": "Fr 10:05",
+					"action": "Halt",
+					"trasse_to_next": "TN-0050"
+				},
+				{
+					"station": "Oberhausen",
+					"arrive_min": 7295,
+					"depart_min": 7835,
+					"time_min": 7295,
+					"time": "Sa 01:35",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0051"
+				},
+				{
+					"station": "Duisburg",
+					"arrive_min": 7905,
+					"depart_min": 8295,
+					"time_min": 7905,
+					"time": "Sa 11:45",
+					"action": "Halt",
+					"trasse_to_next": "TN-0052"
+				},
+				{
+					"station": "Düsseldorf",
+					"arrive_min": 8440,
+					"depart_min": 8890,
+					"time_min": 8440,
+					"time": "Sa 20:40",
+					"action": "Halt",
+					"trasse_to_next": "TN-0053"
+				},
+				{
+					"station": "Krefeld",
+					"arrive_min": 9035,
+					"depart_min": 9275,
+					"time_min": 9035,
+					"time": "So 06:35",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0054"
+				},
+				{
+					"station": "Emmerich am Rhein",
+					"arrive_min": 9710,
+					"depart_min": 10075,
+					"time_min": 9710,
+					"time": "So 17:50",
+					"action": "Beladung"
+				}
+			],
+			"loco_type": "TRAXX Heavy",
+			"loco_id": "TRAXX Heavy 01"
+		},
+		{
+			"id": "line_8",
+			"label": "Bremen → Saarbrücken",
+			"departure": "Mo 07:00",
+			"arrival": "So 14:10",
+			"departure_min": 420,
+			"total_duration_min": 4750,
+			"station_schedule": [
+				{
+					"station": "Bremen",
+					"arrive_min": 0,
+					"depart_min": 420,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0055"
+				},
+				{
+					"station": "Osnabrück",
+					"arrive_min": 1210,
+					"depart_min": 1570,
+					"time_min": 1210,
+					"time": "Mo 20:10",
+					"action": "Halt",
+					"trasse_to_next": "TN-0056"
+				},
+				{
+					"station": "Rheine",
+					"arrive_min": 1885,
+					"depart_min": 2545,
+					"time_min": 1885,
+					"time": "Di 07:25",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0057"
+				},
+				{
+					"station": "Herne",
+					"arrive_min": 3175,
+					"depart_min": 3745,
+					"time_min": 3175,
+					"time": "Mi 04:55",
+					"action": "Halt",
+					"trasse_to_next": "TN-0058"
+				},
+				{
+					"station": "Dortmund",
+					"arrive_min": 3905,
+					"depart_min": 4355,
+					"time_min": 3905,
+					"time": "Mi 17:05",
+					"action": "Halt",
+					"trasse_to_next": "TN-0059"
+				},
+				{
+					"station": "Düsseldorf",
+					"arrive_min": 4830,
+					"depart_min": 5220,
+					"time_min": 4830,
+					"time": "Do 08:30",
+					"action": "Halt",
+					"trasse_to_next": "TN-0060"
+				},
+				{
+					"station": "Duisburg",
+					"arrive_min": 5380,
+					"depart_min": 5890,
+					"time_min": 5380,
+					"time": "Do 17:40",
+					"action": "Halt",
+					"trasse_to_next": "TN-0061"
+				},
+				{
+					"station": "Neuss",
+					"arrive_min": 6050,
+					"depart_min": 6290,
+					"time_min": 6050,
+					"time": "Fr 04:50",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0062"
+				},
+				{
+					"station": "Mönchengladbach",
+					"arrive_min": 6450,
+					"depart_min": 6870,
+					"time_min": 6450,
+					"time": "Fr 11:30",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0063"
+				},
+				{
+					"station": "Köln",
+					"arrive_min": 7265,
+					"depart_min": 7475,
+					"time_min": 7265,
+					"time": "Sa 01:05",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0064"
+				},
+				{
+					"station": "Trier",
+					"arrive_min": 8425,
+					"depart_min": 8935,
+					"time_min": 8425,
+					"time": "Sa 20:25",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0065"
+				},
+				{
+					"station": "Saarbrücken",
+					"arrive_min": 9490,
+					"depart_min": 10075,
+					"time_min": 9490,
+					"time": "So 14:10",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "TRAXX Heavy",
+			"loco_id": "TRAXX Heavy 02"
+		},
+		{
+			"id": "line_9",
+			"label": "Osnabrück → Nürnberg",
+			"departure": "Mo 07:30",
+			"arrival": "So 15:30",
+			"departure_min": 450,
+			"total_duration_min": 8490,
+			"station_schedule": [
+				{
+					"station": "Nürnberg",
+					"arrive_min": 0,
+					"depart_min": 450,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0066"
+				},
+				{
+					"station": "Bebra",
+					"arrive_min": 4695,
+					"depart_min": 4935,
+					"time_min": 4695,
+					"time": "Do 06:15",
+					"action": "Halt",
+					"trasse_to_next": "TN-0067"
+				},
+				{
+					"station": "Kassel",
+					"arrive_min": 5830,
+					"depart_min": 6220,
+					"time_min": 5830,
+					"time": "Fr 01:10",
+					"action": "Halt",
+					"trasse_to_next": "TN-0068"
+				},
+				{
+					"station": "Osnabrück",
+					"arrive_min": 9570,
+					"depart_min": 10075,
+					"time_min": 9570,
+					"time": "So 15:30",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "TRAXX Heavy",
+			"loco_id": "TRAXX Heavy 03"
+		},
+		{
+			"id": "line_10",
+			"label": "Leipzig → Karlsruhe",
+			"departure": "Mo 06:30",
+			"arrival": "So 17:00",
+			"departure_min": 390,
+			"total_duration_min": 6210,
+			"station_schedule": [
+				{
+					"station": "Leipzig",
+					"arrive_min": 0,
+					"depart_min": 390,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0046"
+				},
+				{
+					"station": "Halle (Saale)",
+					"arrive_min": 785,
+					"depart_min": 1475,
+					"time_min": 785,
+					"time": "Mo 13:05",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0069"
+				},
+				{
+					"station": "Erfurt",
+					"arrive_min": 2665,
+					"depart_min": 3265,
+					"time_min": 2665,
+					"time": "Di 20:25",
+					"action": "Halt",
+					"trasse_to_next": "TN-0070"
+				},
+				{
+					"station": "Bebra",
+					"arrive_min": 4455,
+					"depart_min": 5115,
+					"time_min": 4455,
+					"time": "Do 02:15",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0071"
+				},
+				{
+					"station": "Frankfurt am Main",
+					"arrive_min": 6700,
+					"depart_min": 7030,
+					"time_min": 6700,
+					"time": "Fr 15:40",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0072"
+				},
+				{
+					"station": "Mannheim",
+					"arrive_min": 7955,
+					"depart_min": 8405,
+					"time_min": 7955,
+					"time": "Sa 12:35",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0073"
+				},
+				{
+					"station": "Ludwigshafen am Rhein",
+					"arrive_min": 8535,
+					"depart_min": 8865,
+					"time_min": 8535,
+					"time": "Sa 22:15",
+					"action": "Halt",
+					"trasse_to_next": "TN-0074"
+				},
+				{
+					"station": "Karlsruhe",
+					"arrive_min": 9660,
+					"depart_min": 10075,
+					"time_min": 9660,
+					"time": "So 17:00",
+					"action": "Beladung"
+				}
+			],
+			"loco_type": "Rangierlok",
+			"loco_id": "Rangierlok 01"
+		},
+		{
+			"id": "line_11",
+			"label": "Aachen → München",
+			"departure": "Mo 07:30",
+			"arrival": "So 12:35",
+			"departure_min": 450,
+			"total_duration_min": 5765,
+			"station_schedule": [
+				{
+					"station": "Aachen",
+					"arrive_min": 0,
+					"depart_min": 450,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0075"
+				},
+				{
+					"station": "Köln",
+					"arrive_min": 1090,
+					"depart_min": 1720,
+					"time_min": 1090,
+					"time": "Mo 18:10",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0076"
+				},
+				{
+					"station": "Mainz",
+					"arrive_min": 3215,
+					"depart_min": 3815,
+					"time_min": 3215,
+					"time": "Mi 05:35",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0077"
+				},
+				{
+					"station": "Mannheim",
+					"arrive_min": 4350,
+					"depart_min": 4890,
+					"time_min": 4350,
+					"time": "Do 00:30",
+					"action": "Halt",
+					"trasse_to_next": "TN-0078"
+				},
+				{
+					"station": "Kornwestheim",
+					"arrive_min": 5850,
+					"depart_min": 6240,
+					"time_min": 5850,
+					"time": "Fr 01:30",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0079"
+				},
+				{
+					"station": "Ulm",
+					"arrive_min": 7095,
+					"depart_min": 7425,
+					"time_min": 7095,
+					"time": "Fr 22:15",
+					"action": "Halt",
+					"trasse_to_next": "TN-0080"
+				},
+				{
+					"station": "Augsburg",
+					"arrive_min": 8170,
+					"depart_min": 8860,
+					"time_min": 8170,
+					"time": "Sa 16:10",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0081"
+				},
+				{
+					"station": "München",
+					"arrive_min": 9395,
+					"depart_min": 10075,
+					"time_min": 9395,
+					"time": "So 12:35",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "Rangierlok",
+			"loco_id": "Rangierlok 02"
+		},
+		{
+			"id": "line_12",
+			"label": "Hannover → Görlitz",
+			"departure": "Mo 04:30",
+			"arrival": "So 18:30",
+			"departure_min": 270,
+			"total_duration_min": 8610,
+			"station_schedule": [
+				{
+					"station": "Görlitz",
+					"arrive_min": 0,
+					"depart_min": 270,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0082"
+				},
+				{
+					"station": "Senftenberg",
+					"arrive_min": 1735,
+					"depart_min": 1975,
+					"time_min": 1735,
+					"time": "Di 04:55",
+					"action": "Halt",
+					"trasse_to_next": "TN-0083"
+				},
+				{
+					"station": "Dresden",
+					"arrive_min": 3075,
+					"depart_min": 3375,
+					"time_min": 3075,
+					"time": "Mi 03:15",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0084"
+				},
+				{
+					"station": "Magdeburg",
+					"arrive_min": 6855,
+					"depart_min": 7185,
+					"time_min": 6855,
+					"time": "Fr 18:15",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0085"
+				},
+				{
+					"station": "Hannover",
+					"arrive_min": 9750,
+					"depart_min": 10075,
+					"time_min": 9750,
+					"time": "So 18:30",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "Rangierlok",
+			"loco_id": "Rangierlok 03"
+		},
+		{
+			"id": "line_13",
+			"label": "Rostock → Hagen",
+			"departure": "Mo 10:00",
+			"arrival": "So 18:55",
+			"departure_min": 600,
+			"total_duration_min": 6505,
+			"station_schedule": [
+				{
+					"station": "Hagen",
+					"arrive_min": 0,
+					"depart_min": 600,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Halt",
+					"trasse_to_next": "TN-0086"
+				},
+				{
+					"station": "Schwerte",
+					"arrive_min": 740,
+					"depart_min": 980,
+					"time_min": 740,
+					"time": "Mo 12:20",
+					"action": "Halt",
+					"trasse_to_next": "TN-0031"
+				},
+				{
+					"station": "Hamm",
+					"arrive_min": 1405,
+					"depart_min": 1975,
+					"time_min": 1405,
+					"time": "Mo 23:25",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0087"
+				},
+				{
+					"station": "Osnabrück",
+					"arrive_min": 2965,
+					"depart_min": 3535,
+					"time_min": 2965,
+					"time": "Mi 01:25",
+					"action": "Halt",
+					"trasse_to_next": "TN-0088"
+				},
+				{
+					"station": "Bremen",
+					"arrive_min": 4950,
+					"depart_min": 5610,
+					"time_min": 4950,
+					"time": "Do 10:30",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0089"
+				},
+				{
+					"station": "Hamburg",
+					"arrive_min": 6885,
+					"depart_min": 7335,
+					"time_min": 6885,
+					"time": "Fr 18:45",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0090"
+				},
+				{
+					"station": "Lübeck",
+					"arrive_min": 8465,
+					"depart_min": 8645,
+					"time_min": 8465,
+					"time": "Sa 21:05",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0091"
+				},
+				{
+					"station": "Rostock",
+					"arrive_min": 9775,
+					"depart_min": 10075,
+					"time_min": 9775,
+					"time": "So 18:55",
+					"action": "Halt"
+				}
+			],
+			"loco_type": "Diesellok",
+			"loco_id": "Diesellok 01"
+		},
+		{
+			"id": "line_14",
+			"label": "Hamburg → Zwickau",
+			"departure": "Mo 07:30",
+			"arrival": "So 13:35",
+			"departure_min": 450,
+			"total_duration_min": 7685,
+			"station_schedule": [
+				{
+					"station": "Zwickau",
+					"arrive_min": 0,
+					"depart_min": 450,
+					"time_min": 0,
+					"time": "Mo 00:00",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0092"
+				},
+				{
+					"station": "Chemnitz",
+					"arrive_min": 1240,
+					"depart_min": 1780,
+					"time_min": 1240,
+					"time": "Mo 20:40",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0045"
+				},
+				{
+					"station": "Leipzig",
+					"arrive_min": 3160,
+					"depart_min": 3460,
+					"time_min": 3160,
+					"time": "Mi 04:40",
+					"action": "Beladung",
+					"trasse_to_next": "TN-0093"
+				},
+				{
+					"station": "Magdeburg",
+					"arrive_min": 5430,
+					"depart_min": 5910,
+					"time_min": 5430,
+					"time": "Do 18:30",
+					"action": "Entladung",
+					"trasse_to_next": "TN-0094"
+				},
+				{
+					"station": "Hamburg",
+					"arrive_min": 9455,
+					"depart_min": 10075,
+					"time_min": 9455,
+					"time": "So 13:35",
+					"action": "Beladung"
+				}
+			],
+			"loco_type": "Diesellok",
+			"loco_id": "Diesellok 02"
+		}
+	],
+	"features": [
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					12.1,
+					54.147
+				]
+			},
+			"properties": {
+				"id": "Rostock",
+				"station_label": "Rostock",
+				"station_id": "Rostock"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13,
+					52.557
+				]
+			},
+			"properties": {
+				"id": "Wustermark",
+				"station_label": "Wustermark",
+				"station_id": "Wustermark"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13.308,
+					52.336
+				]
+			},
+			"properties": {
+				"id": "Berlin",
+				"station_label": "Berlin",
+				"station_id": "Berlin"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13.996,
+					51.523
+				]
+			},
+			"properties": {
+				"id": "Senftenberg",
+				"station_label": "Senftenberg",
+				"station_id": "Senftenberg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13.704167,
+					51.055556
+				]
+			},
+			"properties": {
+				"id": "Dresden",
+				"station_label": "Dresden",
+				"station_id": "Dresden"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					14.988,
+					51.152
+				]
+			},
+			"properties": {
+				"id": "Görlitz",
+				"station_label": "Görlitz",
+				"station_id": "Görlitz"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.401,
+					54.769
+				]
+			},
+			"properties": {
+				"id": "Flensburg",
+				"station_label": "Flensburg",
+				"station_id": "Flensburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					10.066,
+					53.406
+				]
+			},
+			"properties": {
+				"id": "Hamburg",
+				"station_label": "Hamburg",
+				"station_id": "Hamburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.568,
+					52.393
+				]
+			},
+			"properties": {
+				"id": "Hannover",
+				"station_label": "Hannover",
+				"station_id": "Hannover"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.497,
+					51.315
+				]
+			},
+			"properties": {
+				"id": "Kassel",
+				"station_label": "Kassel",
+				"station_id": "Kassel"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.797,
+					50.971
+				]
+			},
+			"properties": {
+				"id": "Bebra",
+				"station_label": "Bebra",
+				"station_id": "Bebra"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.987,
+					48.401
+				]
+			},
+			"properties": {
+				"id": "Ulm",
+				"station_label": "Ulm",
+				"station_id": "Ulm"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.728,
+					47.554
+				]
+			},
+			"properties": {
+				"id": "Lindau (Bodensee)",
+				"station_label": "Lindau (Bodensee)",
+				"station_id": "Lindau (Bodensee)"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					14.55,
+					52.347
+				]
+			},
+			"properties": {
+				"id": "Frankfurt (Oder)",
+				"station_label": "Frankfurt (Oder)",
+				"station_id": "Frankfurt (Oder)"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13.028,
+					52.293
+				]
+			},
+			"properties": {
+				"id": "Neuseddin",
+				"station_label": "Neuseddin",
+				"station_id": "Neuseddin"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					12.307,
+					51.376
+				]
+			},
+			"properties": {
+				"id": "Leipzig",
+				"station_label": "Leipzig",
+				"station_id": "Leipzig"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					12.49,
+					50.723
+				]
+			},
+			"properties": {
+				"id": "Zwickau",
+				"station_label": "Zwickau",
+				"station_id": "Zwickau"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.082,
+					49.43
+				]
+			},
+			"properties": {
+				"id": "Nürnberg",
+				"station_label": "Nürnberg",
+				"station_id": "Nürnberg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.425,
+					48.766
+				]
+			},
+			"properties": {
+				"id": "Ingolstadt",
+				"station_label": "Ingolstadt",
+				"station_id": "Ingolstadt"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.995,
+					49.24
+				]
+			},
+			"properties": {
+				"id": "Saarbrücken",
+				"station_label": "Saarbrücken",
+				"station_id": "Saarbrücken"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.403,
+					49.009
+				]
+			},
+			"properties": {
+				"id": "Karlsruhe",
+				"station_label": "Karlsruhe",
+				"station_id": "Karlsruhe"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					9.185,
+					48.861
+				]
+			},
+			"properties": {
+				"id": "Kornwestheim",
+				"station_label": "Kornwestheim",
+				"station_id": "Kornwestheim"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					12.14,
+					49.02
+				]
+			},
+			"properties": {
+				"id": "Regensburg",
+				"station_label": "Regensburg",
+				"station_id": "Regensburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					13.45,
+					48.574
+				]
+			},
+			"properties": {
+				"id": "Passau",
+				"station_label": "Passau",
+				"station_id": "Passau"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.118,
+					53.529
+				]
+			},
+			"properties": {
+				"id": "Wilhelmshaven",
+				"station_label": "Wilhelmshaven",
+				"station_id": "Wilhelmshaven"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.058,
+					52.28
+				]
+			},
+			"properties": {
+				"id": "Osnabrück",
+				"station_label": "Osnabrück",
+				"station_id": "Osnabrück"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.44,
+					52.28
+				]
+			},
+			"properties": {
+				"id": "Rheine",
+				"station_label": "Rheine",
+				"station_id": "Rheine"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.82,
+					51.678
+				]
+			},
+			"properties": {
+				"id": "Hamm",
+				"station_label": "Hamm",
+				"station_id": "Hamm"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.565,
+					51.442
+				]
+			},
+			"properties": {
+				"id": "Schwerte",
+				"station_label": "Schwerte",
+				"station_id": "Schwerte"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.738,
+					50.11
+				]
+			},
+			"properties": {
+				"id": "Frankfurt am Main",
+				"station_label": "Frankfurt am Main",
+				"station_id": "Frankfurt am Main"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.476,
+					49.506
+				]
+			},
+			"properties": {
+				"id": "Mannheim",
+				"station_label": "Mannheim",
+				"station_id": "Mannheim"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.431,
+					49.512
+				]
+			},
+			"properties": {
+				"id": "Ludwigshafen am Rhein",
+				"station_label": "Ludwigshafen am Rhein",
+				"station_id": "Ludwigshafen am Rhein"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.949,
+					48.476
+				]
+			},
+			"properties": {
+				"id": "Offenburg",
+				"station_label": "Offenburg",
+				"station_id": "Offenburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.842,
+					47.997
+				]
+			},
+			"properties": {
+				"id": "Freiburg im Breisgau",
+				"station_label": "Freiburg im Breisgau",
+				"station_id": "Freiburg im Breisgau"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.615,
+					47.593
+				]
+			},
+			"properties": {
+				"id": "Weil am Rhein",
+				"station_label": "Weil am Rhein",
+				"station_id": "Weil am Rhein"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.695,
+					49.8
+				]
+			},
+			"properties": {
+				"id": "Trier",
+				"station_label": "Trier",
+				"station_id": "Trier"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.596,
+					50.367
+				]
+			},
+			"properties": {
+				"id": "Koblenz",
+				"station_label": "Koblenz",
+				"station_id": "Koblenz"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.641,
+					52.139
+				]
+			},
+			"properties": {
+				"id": "Magdeburg",
+				"station_label": "Magdeburg",
+				"station_id": "Magdeburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.6,
+					53.583
+				]
+			},
+			"properties": {
+				"id": "Bremerhaven",
+				"station_label": "Bremerhaven",
+				"station_id": "Bremerhaven"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.813,
+					53.078
+				]
+			},
+			"properties": {
+				"id": "Bremen",
+				"station_label": "Bremen",
+				"station_id": "Bremen"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.03,
+					50.98
+				]
+			},
+			"properties": {
+				"id": "Erfurt",
+				"station_label": "Erfurt",
+				"station_id": "Erfurt"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.247,
+					51.833
+				]
+			},
+			"properties": {
+				"id": "Emmerich am Rhein",
+				"station_label": "Emmerich am Rhein",
+				"station_id": "Emmerich am Rhein"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.641,
+					51.353
+				]
+			},
+			"properties": {
+				"id": "Krefeld",
+				"station_label": "Krefeld",
+				"station_id": "Krefeld"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.855,
+					51.179
+				]
+			},
+			"properties": {
+				"id": "Düsseldorf",
+				"station_label": "Düsseldorf",
+				"station_id": "Düsseldorf"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.765,
+					51.379
+				]
+			},
+			"properties": {
+				"id": "Duisburg",
+				"station_label": "Duisburg",
+				"station_id": "Duisburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.829,
+					51.496
+				]
+			},
+			"properties": {
+				"id": "Oberhausen",
+				"station_label": "Oberhausen",
+				"station_id": "Oberhausen"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.483,
+					51.387
+				]
+			},
+			"properties": {
+				"id": "Hagen",
+				"station_label": "Hagen",
+				"station_id": "Hagen"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.456,
+					51.528
+				]
+			},
+			"properties": {
+				"id": "Dortmund",
+				"station_label": "Dortmund",
+				"station_id": "Dortmund"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.968,
+					51.497
+				]
+			},
+			"properties": {
+				"id": "Halle (Saale)",
+				"station_label": "Halle (Saale)",
+				"station_id": "Halle (Saale)"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					12.959,
+					50.852
+				]
+			},
+			"properties": {
+				"id": "Chemnitz",
+				"station_label": "Chemnitz",
+				"station_id": "Chemnitz"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					7.216,
+					51.536
+				]
+			},
+			"properties": {
+				"id": "Herne",
+				"station_label": "Herne",
+				"station_id": "Herne"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.685,
+					51.198
+				]
+			},
+			"properties": {
+				"id": "Neuss",
+				"station_label": "Neuss",
+				"station_id": "Neuss"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.442,
+					51.195
+				]
+			},
+			"properties": {
+				"id": "Mönchengladbach",
+				"station_label": "Mönchengladbach",
+				"station_id": "Mönchengladbach"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.922,
+					50.898
+				]
+			},
+			"properties": {
+				"id": "Köln",
+				"station_label": "Köln",
+				"station_id": "Köln"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					6.053895,
+					50.78993
+				]
+			},
+			"properties": {
+				"id": "Aachen",
+				"station_label": "Aachen",
+				"station_id": "Aachen"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					8.356,
+					49.991
+				]
+			},
+			"properties": {
+				"id": "Mainz",
+				"station_label": "Mainz",
+				"station_id": "Mainz"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					10.889,
+					48.385
+				]
+			},
+			"properties": {
+				"id": "Augsburg",
+				"station_label": "Augsburg",
+				"station_id": "Augsburg"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					11.558,
+					48.205
+				]
+			},
+			"properties": {
+				"id": "München",
+				"station_label": "München",
+				"station_id": "München"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					10.87,
+					53.941
+				]
+			},
+			"properties": {
+				"id": "Lübeck",
+				"station_label": "Lübeck",
+				"station_id": "Lübeck"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.053895,
+						50.78993
+					],
+					[
+						6.922,
+						50.898
+					]
+				]
+			},
+			"properties": {
+				"from": "Aachen",
+				"to": "Köln",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.889,
+						48.385
+					],
+					[
+						11.558,
+						48.205
+					]
+				]
+			},
+			"properties": {
+				"from": "Augsburg",
+				"to": "München",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.889,
+						48.385
+					],
+					[
+						9.987,
+						48.401
+					]
+				]
+			},
+			"properties": {
+				"from": "Augsburg",
+				"to": "Ulm",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.797,
+						50.971
+					],
+					[
+						11.03,
+						50.98
+					]
+				]
+			},
+			"properties": {
+				"from": "Bebra",
+				"to": "Erfurt",
+				"lines": [
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.797,
+						50.971
+					],
+					[
+						8.738,
+						50.11
+					]
+				]
+			},
+			"properties": {
+				"from": "Bebra",
+				"to": "Frankfurt am Main",
+				"lines": [
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 60
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.797,
+						50.971
+					],
+					[
+						9.497,
+						51.315
+					]
+				]
+			},
+			"properties": {
+				"from": "Bebra",
+				"to": "Kassel",
+				"lines": [
+					{
+						"id": "line_1"
+					},
+					{
+						"id": "line_9"
+					}
+				],
+				"duration_min": 20
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.797,
+						50.971
+					],
+					[
+						11.082,
+						49.43
+					]
+				]
+			},
+			"properties": {
+				"from": "Bebra",
+				"to": "Nürnberg",
+				"lines": [
+					{
+						"id": "line_9"
+					}
+				],
+				"duration_min": 95
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.797,
+						50.971
+					],
+					[
+						9.987,
+						48.401
+					]
+				]
+			},
+			"properties": {
+				"from": "Bebra",
+				"to": "Ulm",
+				"lines": [
+					{
+						"id": "line_1"
+					}
+				],
+				"duration_min": 145
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.308,
+						52.336
+					],
+					[
+						14.55,
+						52.347
+					]
+				]
+			},
+			"properties": {
+				"from": "Berlin",
+				"to": "Frankfurt (Oder)",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.308,
+						52.336
+					],
+					[
+						13.028,
+						52.293
+					]
+				]
+			},
+			"properties": {
+				"from": "Berlin",
+				"to": "Neuseddin",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.308,
+						52.336
+					],
+					[
+						13.996,
+						51.523
+					]
+				]
+			},
+			"properties": {
+				"from": "Berlin",
+				"to": "Senftenberg",
+				"lines": [
+					{
+						"id": "line_0"
+					}
+				],
+				"duration_min": 50
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.308,
+						52.336
+					],
+					[
+						13,
+						52.557
+					]
+				]
+			},
+			"properties": {
+				"from": "Berlin",
+				"to": "Wustermark",
+				"lines": [
+					{
+						"id": "line_0"
+					}
+				],
+				"duration_min": 15
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.813,
+						53.078
+					],
+					[
+						8.6,
+						53.583
+					]
+				]
+			},
+			"properties": {
+				"from": "Bremen",
+				"to": "Bremerhaven",
+				"lines": [
+					{
+						"id": "line_6"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.813,
+						53.078
+					],
+					[
+						10.066,
+						53.406
+					]
+				]
+			},
+			"properties": {
+				"from": "Bremen",
+				"to": "Hamburg",
+				"lines": [
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.813,
+						53.078
+					],
+					[
+						9.568,
+						52.393
+					]
+				]
+			},
+			"properties": {
+				"from": "Bremen",
+				"to": "Hannover",
+				"lines": [
+					{
+						"id": "line_6"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.813,
+						53.078
+					],
+					[
+						8.058,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Bremen",
+				"to": "Osnabrück",
+				"lines": [
+					{
+						"id": "line_8"
+					},
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 50
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.959,
+						50.852
+					],
+					[
+						13.704167,
+						51.055556
+					]
+				]
+			},
+			"properties": {
+				"from": "Chemnitz",
+				"to": "Dresden",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.959,
+						50.852
+					],
+					[
+						12.307,
+						51.376
+					]
+				]
+			},
+			"properties": {
+				"from": "Chemnitz",
+				"to": "Leipzig",
+				"lines": [
+					{
+						"id": "line_7"
+					},
+					{
+						"id": "line_14"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.959,
+						50.852
+					],
+					[
+						12.49,
+						50.723
+					]
+				]
+			},
+			"properties": {
+				"from": "Chemnitz",
+				"to": "Zwickau",
+				"lines": [
+					{
+						"id": "line_14"
+					}
+				],
+				"duration_min": 20
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.456,
+						51.528
+					],
+					[
+						6.855,
+						51.179
+					]
+				]
+			},
+			"properties": {
+				"from": "Dortmund",
+				"to": "Düsseldorf",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.456,
+						51.528
+					],
+					[
+						7.483,
+						51.387
+					]
+				]
+			},
+			"properties": {
+				"from": "Dortmund",
+				"to": "Hagen",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.456,
+						51.528
+					],
+					[
+						7.216,
+						51.536
+					]
+				]
+			},
+			"properties": {
+				"from": "Dortmund",
+				"to": "Herne",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.456,
+						51.528
+					],
+					[
+						9.497,
+						51.315
+					]
+				]
+			},
+			"properties": {
+				"from": "Dortmund",
+				"to": "Kassel",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 70
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.704167,
+						51.055556
+					],
+					[
+						14.988,
+						51.152
+					]
+				]
+			},
+			"properties": {
+				"from": "Dresden",
+				"to": "Görlitz",
+				"lines": [
+					{
+						"id": "line_0"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.704167,
+						51.055556
+					],
+					[
+						11.641,
+						52.139
+					]
+				]
+			},
+			"properties": {
+				"from": "Dresden",
+				"to": "Magdeburg",
+				"lines": [
+					{
+						"id": "line_12"
+					}
+				],
+				"duration_min": 95
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.704167,
+						51.055556
+					],
+					[
+						13.996,
+						51.523
+					]
+				]
+			},
+			"properties": {
+				"from": "Dresden",
+				"to": "Senftenberg",
+				"lines": [
+					{
+						"id": "line_0"
+					},
+					{
+						"id": "line_12"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.765,
+						51.379
+					],
+					[
+						6.855,
+						51.179
+					]
+				]
+			},
+			"properties": {
+				"from": "Duisburg",
+				"to": "Düsseldorf",
+				"lines": [
+					{
+						"id": "line_7"
+					},
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.765,
+						51.379
+					],
+					[
+						6.685,
+						51.198
+					]
+				]
+			},
+			"properties": {
+				"from": "Duisburg",
+				"to": "Neuss",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.765,
+						51.379
+					],
+					[
+						6.829,
+						51.496
+					]
+				]
+			},
+			"properties": {
+				"from": "Duisburg",
+				"to": "Oberhausen",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 5
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.855,
+						51.179
+					],
+					[
+						6.641,
+						51.353
+					]
+				]
+			},
+			"properties": {
+				"from": "Düsseldorf",
+				"to": "Krefeld",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.247,
+						51.833
+					],
+					[
+						6.641,
+						51.353
+					]
+				]
+			},
+			"properties": {
+				"from": "Emmerich am Rhein",
+				"to": "Krefeld",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.03,
+						50.98
+					],
+					[
+						11.968,
+						51.497
+					]
+				]
+			},
+			"properties": {
+				"from": "Erfurt",
+				"to": "Halle (Saale)",
+				"lines": [
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.03,
+						50.98
+					],
+					[
+						9.568,
+						52.393
+					]
+				]
+			},
+			"properties": {
+				"from": "Erfurt",
+				"to": "Hannover",
+				"lines": [
+					{
+						"id": "line_6"
+					}
+				],
+				"duration_min": 95
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.03,
+						50.98
+					],
+					[
+						11.082,
+						49.43
+					]
+				]
+			},
+			"properties": {
+				"from": "Erfurt",
+				"to": "Nürnberg",
+				"lines": [
+					{
+						"id": "line_6"
+					}
+				],
+				"duration_min": 85
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.401,
+						54.769
+					],
+					[
+						10.066,
+						53.406
+					]
+				]
+			},
+			"properties": {
+				"from": "Flensburg",
+				"to": "Hamburg",
+				"lines": [
+					{
+						"id": "line_1"
+					}
+				],
+				"duration_min": 80
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.738,
+						50.11
+					],
+					[
+						8.476,
+						49.506
+					]
+				]
+			},
+			"properties": {
+				"from": "Frankfurt am Main",
+				"to": "Mannheim",
+				"lines": [
+					{
+						"id": "line_4"
+					},
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.738,
+						50.11
+					],
+					[
+						7.565,
+						51.442
+					]
+				]
+			},
+			"properties": {
+				"from": "Frankfurt am Main",
+				"to": "Schwerte",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 85
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.842,
+						47.997
+					],
+					[
+						7.949,
+						48.476
+					]
+				]
+			},
+			"properties": {
+				"from": "Freiburg im Breisgau",
+				"to": "Offenburg",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.842,
+						47.997
+					],
+					[
+						7.615,
+						47.593
+					]
+				]
+			},
+			"properties": {
+				"from": "Freiburg im Breisgau",
+				"to": "Weil am Rhein",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						14.988,
+						51.152
+					],
+					[
+						13.996,
+						51.523
+					]
+				]
+			},
+			"properties": {
+				"from": "Görlitz",
+				"to": "Senftenberg",
+				"lines": [
+					{
+						"id": "line_12"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.483,
+						51.387
+					],
+					[
+						6.829,
+						51.496
+					]
+				]
+			},
+			"properties": {
+				"from": "Hagen",
+				"to": "Oberhausen",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.483,
+						51.387
+					],
+					[
+						7.565,
+						51.442
+					]
+				]
+			},
+			"properties": {
+				"from": "Hagen",
+				"to": "Schwerte",
+				"lines": [
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 5
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.968,
+						51.497
+					],
+					[
+						9.497,
+						51.315
+					]
+				]
+			},
+			"properties": {
+				"from": "Halle (Saale)",
+				"to": "Kassel",
+				"lines": [
+					{
+						"id": "line_7"
+					}
+				],
+				"duration_min": 85
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.968,
+						51.497
+					],
+					[
+						12.307,
+						51.376
+					]
+				]
+			},
+			"properties": {
+				"from": "Halle (Saale)",
+				"to": "Leipzig",
+				"lines": [
+					{
+						"id": "line_7"
+					},
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 15
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.066,
+						53.406
+					],
+					[
+						9.568,
+						52.393
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamburg",
+				"to": "Hannover",
+				"lines": [
+					{
+						"id": "line_1"
+					}
+				],
+				"duration_min": 60
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.066,
+						53.406
+					],
+					[
+						10.87,
+						53.941
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamburg",
+				"to": "Lübeck",
+				"lines": [
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.066,
+						53.406
+					],
+					[
+						11.641,
+						52.139
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamburg",
+				"to": "Magdeburg",
+				"lines": [
+					{
+						"id": "line_14"
+					}
+				],
+				"duration_min": 90
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.82,
+						51.678
+					],
+					[
+						8.058,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamm",
+				"to": "Osnabrück",
+				"lines": [
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.82,
+						51.678
+					],
+					[
+						7.44,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamm",
+				"to": "Rheine",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.82,
+						51.678
+					],
+					[
+						7.565,
+						51.442
+					]
+				]
+			},
+			"properties": {
+				"from": "Hamm",
+				"to": "Schwerte",
+				"lines": [
+					{
+						"id": "line_4"
+					},
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 15
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.568,
+						52.393
+					],
+					[
+						9.497,
+						51.315
+					]
+				]
+			},
+			"properties": {
+				"from": "Hannover",
+				"to": "Kassel",
+				"lines": [
+					{
+						"id": "line_1"
+					}
+				],
+				"duration_min": 60
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.568,
+						52.393
+					],
+					[
+						11.641,
+						52.139
+					]
+				]
+			},
+			"properties": {
+				"from": "Hannover",
+				"to": "Magdeburg",
+				"lines": [
+					{
+						"id": "line_12"
+					}
+				],
+				"duration_min": 70
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.216,
+						51.536
+					],
+					[
+						7.44,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Herne",
+				"to": "Rheine",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.425,
+						48.766
+					],
+					[
+						9.185,
+						48.861
+					]
+				]
+			},
+			"properties": {
+				"from": "Ingolstadt",
+				"to": "Kornwestheim",
+				"lines": [
+					{
+						"id": "line_3"
+					}
+				],
+				"duration_min": 80
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.425,
+						48.766
+					],
+					[
+						11.082,
+						49.43
+					]
+				]
+			},
+			"properties": {
+				"from": "Ingolstadt",
+				"to": "Nürnberg",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.425,
+						48.766
+					],
+					[
+						12.14,
+						49.02
+					]
+				]
+			},
+			"properties": {
+				"from": "Ingolstadt",
+				"to": "Regensburg",
+				"lines": [
+					{
+						"id": "line_3"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.425,
+						48.766
+					],
+					[
+						9.987,
+						48.401
+					]
+				]
+			},
+			"properties": {
+				"from": "Ingolstadt",
+				"to": "Ulm",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 55
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.403,
+						49.009
+					],
+					[
+						9.185,
+						48.861
+					]
+				]
+			},
+			"properties": {
+				"from": "Karlsruhe",
+				"to": "Kornwestheim",
+				"lines": [
+					{
+						"id": "line_3"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.403,
+						49.009
+					],
+					[
+						8.431,
+						49.512
+					]
+				]
+			},
+			"properties": {
+				"from": "Karlsruhe",
+				"to": "Ludwigshafen am Rhein",
+				"lines": [
+					{
+						"id": "line_4"
+					},
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 30
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.403,
+						49.009
+					],
+					[
+						7.949,
+						48.476
+					]
+				]
+			},
+			"properties": {
+				"from": "Karlsruhe",
+				"to": "Offenburg",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.403,
+						49.009
+					],
+					[
+						6.995,
+						49.24
+					]
+				]
+			},
+			"properties": {
+				"from": "Karlsruhe",
+				"to": "Saarbrücken",
+				"lines": [
+					{
+						"id": "line_3"
+					}
+				],
+				"duration_min": 55
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.497,
+						51.315
+					],
+					[
+						7.596,
+						50.367
+					]
+				]
+			},
+			"properties": {
+				"from": "Kassel",
+				"to": "Koblenz",
+				"lines": [
+					{
+						"id": "line_5"
+					}
+				],
+				"duration_min": 85
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.497,
+						51.315
+					],
+					[
+						11.641,
+						52.139
+					]
+				]
+			},
+			"properties": {
+				"from": "Kassel",
+				"to": "Magdeburg",
+				"lines": [
+					{
+						"id": "line_5"
+					}
+				],
+				"duration_min": 85
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.497,
+						51.315
+					],
+					[
+						8.058,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Kassel",
+				"to": "Osnabrück",
+				"lines": [
+					{
+						"id": "line_9"
+					}
+				],
+				"duration_min": 75
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						7.596,
+						50.367
+					],
+					[
+						6.695,
+						49.8
+					]
+				]
+			},
+			"properties": {
+				"from": "Koblenz",
+				"to": "Trier",
+				"lines": [
+					{
+						"id": "line_5"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.185,
+						48.861
+					],
+					[
+						8.476,
+						49.506
+					]
+				]
+			},
+			"properties": {
+				"from": "Kornwestheim",
+				"to": "Mannheim",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.185,
+						48.861
+					],
+					[
+						9.987,
+						48.401
+					]
+				]
+			},
+			"properties": {
+				"from": "Kornwestheim",
+				"to": "Ulm",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.922,
+						50.898
+					],
+					[
+						8.356,
+						49.991
+					]
+				]
+			},
+			"properties": {
+				"from": "Köln",
+				"to": "Mainz",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 70
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.922,
+						50.898
+					],
+					[
+						6.442,
+						51.195
+					]
+				]
+			},
+			"properties": {
+				"from": "Köln",
+				"to": "Mönchengladbach",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.922,
+						50.898
+					],
+					[
+						6.695,
+						49.8
+					]
+				]
+			},
+			"properties": {
+				"from": "Köln",
+				"to": "Trier",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 60
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.307,
+						51.376
+					],
+					[
+						11.641,
+						52.139
+					]
+				]
+			},
+			"properties": {
+				"from": "Leipzig",
+				"to": "Magdeburg",
+				"lines": [
+					{
+						"id": "line_14"
+					}
+				],
+				"duration_min": 50
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.307,
+						51.376
+					],
+					[
+						13.028,
+						52.293
+					]
+				]
+			},
+			"properties": {
+				"from": "Leipzig",
+				"to": "Neuseddin",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 55
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.307,
+						51.376
+					],
+					[
+						12.49,
+						50.723
+					]
+				]
+			},
+			"properties": {
+				"from": "Leipzig",
+				"to": "Zwickau",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 35
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						9.728,
+						47.554
+					],
+					[
+						9.987,
+						48.401
+					]
+				]
+			},
+			"properties": {
+				"from": "Lindau (Bodensee)",
+				"to": "Ulm",
+				"lines": [
+					{
+						"id": "line_1"
+					}
+				],
+				"duration_min": 50
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.431,
+						49.512
+					],
+					[
+						8.476,
+						49.506
+					]
+				]
+			},
+			"properties": {
+				"from": "Ludwigshafen am Rhein",
+				"to": "Mannheim",
+				"lines": [
+					{
+						"id": "line_4"
+					},
+					{
+						"id": "line_10"
+					}
+				],
+				"duration_min": 5
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						10.87,
+						53.941
+					],
+					[
+						12.1,
+						54.147
+					]
+				]
+			},
+			"properties": {
+				"from": "Lübeck",
+				"to": "Rostock",
+				"lines": [
+					{
+						"id": "line_13"
+					}
+				],
+				"duration_min": 40
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.641,
+						52.139
+					],
+					[
+						13,
+						52.557
+					]
+				]
+			},
+			"properties": {
+				"from": "Magdeburg",
+				"to": "Wustermark",
+				"lines": [
+					{
+						"id": "line_5"
+					}
+				],
+				"duration_min": 50
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.356,
+						49.991
+					],
+					[
+						8.476,
+						49.506
+					]
+				]
+			},
+			"properties": {
+				"from": "Mainz",
+				"to": "Mannheim",
+				"lines": [
+					{
+						"id": "line_11"
+					}
+				],
+				"duration_min": 25
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.442,
+						51.195
+					],
+					[
+						6.685,
+						51.198
+					]
+				]
+			},
+			"properties": {
+				"from": "Mönchengladbach",
+				"to": "Neuss",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 10
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.082,
+						49.43
+					],
+					[
+						12.14,
+						49.02
+					]
+				]
+			},
+			"properties": {
+				"from": "Nürnberg",
+				"to": "Regensburg",
+				"lines": [
+					{
+						"id": "line_6"
+					}
+				],
+				"duration_min": 45
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						11.082,
+						49.43
+					],
+					[
+						12.49,
+						50.723
+					]
+				]
+			},
+			"properties": {
+				"from": "Nürnberg",
+				"to": "Zwickau",
+				"lines": [
+					{
+						"id": "line_2"
+					}
+				],
+				"duration_min": 90
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.058,
+						52.28
+					],
+					[
+						7.44,
+						52.28
+					]
+				]
+			},
+			"properties": {
+				"from": "Osnabrück",
+				"to": "Rheine",
+				"lines": [
+					{
+						"id": "line_4"
+					},
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 20
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						8.058,
+						52.28
+					],
+					[
+						8.118,
+						53.529
+					]
+				]
+			},
+			"properties": {
+				"from": "Osnabrück",
+				"to": "Wilhelmshaven",
+				"lines": [
+					{
+						"id": "line_4"
+					}
+				],
+				"duration_min": 70
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						13.45,
+						48.574
+					],
+					[
+						12.14,
+						49.02
+					]
+				]
+			},
+			"properties": {
+				"from": "Passau",
+				"to": "Regensburg",
+				"lines": [
+					{
+						"id": "line_3"
+					}
+				],
+				"duration_min": 55
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						12.1,
+						54.147
+					],
+					[
+						13,
+						52.557
+					]
+				]
+			},
+			"properties": {
+				"from": "Rostock",
+				"to": "Wustermark",
+				"lines": [
+					{
+						"id": "line_0"
+					}
+				],
+				"duration_min": 95
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[
+						6.995,
+						49.24
+					],
+					[
+						6.695,
+						49.8
+					]
+				]
+			},
+			"properties": {
+				"from": "Saarbrücken",
+				"to": "Trier",
+				"lines": [
+					{
+						"id": "line_8"
+					}
+				],
+				"duration_min": 35
+			}
+		}
+	]
+}
