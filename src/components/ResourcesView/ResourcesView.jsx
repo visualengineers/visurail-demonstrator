@@ -5,6 +5,7 @@ import {
   ROUTE_COLORS_MAP,
   ROUTE_COLORS_SPACETIME,
 } from "../../data/locoRouteColors";
+import fundingLogo from "../../assets/EFRE-ESF_logo.png";
 
 function getLocoColor(routeId, condition) {
   const routeColors =
@@ -179,6 +180,15 @@ export default function ResourcesView({
           </div>
         </>
       )}
+
+      <footer className="resources-view__footer">
+        <img
+          src={fundingLogo}
+          alt="Projektförderung durch EFRE und ESF"
+          className="resources-view__funding-logo"
+        />
+      </footer>
+      
     </aside>
   );
 }
