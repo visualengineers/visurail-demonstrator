@@ -64,20 +64,18 @@ function FormattedText({ text = "" }) {
 }
 
 /**
- * Seitenpanel für eine geführte VisuRail-Mission.
+ * Seitenpanel für ein geführtes VisuRail-Planspiel.
  *
  * Props:
- * - missionId: ID aus MISSIONS (optional, Standard: erste Mission)
+ * - missionId: ID aus MISSIONS (optional, Standard: erstes Planspiel)
  * - onOpenResearch(view): z. B. (view) => setActiveTab(view)
- * - onExit(): optionaler Rückweg zur freien Erkundung
  *
- * Missionsdaten und Antwortprüfung kommen aus missions.js.
+ * Planspieldaten und Antwortprüfung kommen aus missions.js.
  * Der Komponenten-State gehört ausdrücklich nicht in missions.js.
  */
 export default function MissionSidePanel({
   missionId = "mission_lindau",
   onOpenResearch,
-  onExit,
 }) {
   const mission = MISSIONS.find((item) => item.id === missionId) ?? MISSIONS[0];
 
@@ -87,7 +85,7 @@ export default function MissionSidePanel({
   const [feedback, setFeedback] = useState(null);
   const [history, setHistory] = useState([]);
 
-  // Ein Wechsel zu einer anderen Mission beginnt mit deren erster Aufgabe.
+  // Ein Wechsel zu einem anderen Planspiel beginnt mit deren erster Aufgabe.
   useEffect(() => {
     setTaskIndex(0);
     setSelectedAnswer("");
@@ -154,7 +152,6 @@ export default function MissionSidePanel({
     <aside className="mission-panel" aria-label="Leitstelle – Planungsmission">
       <header className="mission-panel__header">
         <div>
-          <p className="mission-panel__eyebrow">PLANUNGSMISSION</p>
           <h2>Leitstelle</h2>
         </div>
         <span className="mission-panel__count">
@@ -218,7 +215,7 @@ export default function MissionSidePanel({
               className="mission-panel__button mission-panel__button--secondary"
               onClick={restart}
             >
-              Mission erneut starten
+              Planspiel erneut starten
             </button>
           </section>
         ) : (
@@ -307,7 +304,7 @@ export default function MissionSidePanel({
                 onClick={() => advanceTask(false)}
               >
                 {taskIndex === mission.tasks.length - 1
-                  ? "Mission abschließen"
+                  ? "Planspiel abschließen"
                   : "Nächster Auftrag"}
               </button>
             )}
@@ -315,13 +312,6 @@ export default function MissionSidePanel({
         )}
       </div>
 
-      {typeof onExit === "function" && (
-        <footer className="mission-panel__footer">
-          <button type="button" className="mission-panel__text-button" onClick={onExit}>
-            Mission verlassen
-          </button>
-        </footer>
-      )}
     </aside>
   );
 }

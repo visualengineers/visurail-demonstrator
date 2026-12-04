@@ -28,7 +28,6 @@ export default function ContextPanel({
           onOpenResearch={(targetSection) =>
             onSectionChange?.(targetSection || "research")
           }
-          onExit={() => onSectionChange?.("explore")}
         />
       </div>
 

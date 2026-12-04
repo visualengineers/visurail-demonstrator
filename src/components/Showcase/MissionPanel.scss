@@ -45,12 +45,6 @@
   font-weight: 600;
 }
 
-/* "PLANUNGSMISSION" ist durch den aktiven Tab bereits erkennbar.
-   Nur visuell ausblenden; die JSX-Struktur bleibt unberührt. */
-.mission-panel__eyebrow {
-  display: none;
-}
-
 .mission-panel__step-label {
   margin: 0 0 6px;
   color: #5a6a79;
@@ -388,12 +382,6 @@
   font-size: 12px;
 }
 
-/* Footer bleibt unten fixiert, nimmt aber etwas weniger horizontale Fläche ein. */
-.mission-panel__footer {
-  border-top: 1px solid #dce4ea;
-  padding: 3px 4px;
-}
-
 /* App.scss enthält generische Regeln für label/p/button. Hier gewinnt das
    gezielte Missionslayout, ohne !important und ohne neue Breakpoints. */
 .showcase__context .mission-panel__option {
@@ -433,10 +421,6 @@
 
   .mission-panel__progress {
     padding: 0 4px;
-  }
-
-  .mission-panel__footer {
-    padding: 4px 4px;
   }
 
   /* On touch devices retain a comfortable tap target. */
