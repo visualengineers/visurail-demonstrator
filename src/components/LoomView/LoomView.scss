@@ -151,3 +151,27 @@
   overflow: visible;
   pointer-events: none;
 }
+
+
+/* =========================================
+   Responsive station label sizes
+   ========================================= */
+
+/* Default font size for both maps */
+.loom-view svg text[data-point-type="station-label"] {
+  font-size: 39px;
+}
+
+/* Larger screens */
+@media (min-height: 1000px) {
+  .loom-view svg text[data-point-type="station-label"] {
+    font-size: 44px;
+  }
+}
+
+/* Very large screens */
+@media (min-height: 1400px) {
+  .loom-view svg text[data-point-type="station-label"] {
+    font-size: 48px;
+  }
+}
